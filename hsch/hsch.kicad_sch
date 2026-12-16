@@ -1,0 +1,571 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "5e0eed80-e1d2-4c1e-b02c-dbc9ac5d14c4")
+	(paper "A4")
+	(lib_symbols)
+	(junction
+		(at 90.17 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "03d36f3b-002f-4a8e-bafa-0534aeb00ac6")
+	)
+	(junction
+		(at 90.17 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "59d678ef-0629-46eb-9b98-7c6a378c4da4")
+	)
+	(junction
+		(at 137.16 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8d490d1e-1567-480f-90db-a31d62a4d986")
+	)
+	(junction
+		(at 81.28 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c6696d54-cc49-48a2-b2d0-98585401c4ce")
+	)
+	(no_connect
+		(at 73.66 82.55)
+		(uuid "4587192e-f46c-46ec-998c-590347722fc1")
+	)
+	(no_connect
+		(at 73.66 77.47)
+		(uuid "46a42dcf-94d4-4d8b-842c-712339623ace")
+	)
+	(wire
+		(pts
+			(xy 81.28 53.34) (xy 81.28 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "085e18f6-bc20-44ec-baa6-86023fcb8202")
+	)
+	(wire
+		(pts
+			(xy 90.17 77.47) (xy 90.17 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a7cf7e9-075d-4901-beb5-dda35d216bcb")
+	)
+	(wire
+		(pts
+			(xy 144.78 99.06) (xy 137.16 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ee16052-1e24-497a-97b7-1c27e3dea9ec")
+	)
+	(wire
+		(pts
+			(xy 137.16 77.47) (xy 90.17 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1879efbb-fb4f-4c03-8814-b1cf418cb435")
+	)
+	(wire
+		(pts
+			(xy 90.17 60.96) (xy 93.98 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27daf4dd-61e2-4a57-9a2a-27e06f6d18ab")
+	)
+	(wire
+		(pts
+			(xy 144.78 62.23) (xy 137.16 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36d7a807-3dc4-4461-b571-079c694c0671")
+	)
+	(wire
+		(pts
+			(xy 137.16 77.47) (xy 137.16 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ab0e8c4-7365-4ae3-8618-d55aa7f1f462")
+	)
+	(wire
+		(pts
+			(xy 81.28 53.34) (xy 93.98 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "491de49d-7264-4e55-ac0b-574cca497e13")
+	)
+	(wire
+		(pts
+			(xy 73.66 53.34) (xy 81.28 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a256609-b9c3-4516-b5d5-dcdc8e518c78")
+	)
+	(wire
+		(pts
+			(xy 81.28 90.17) (xy 93.98 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af4da93f-f5ec-4dcb-a7e4-44561a3ea32c")
+	)
+	(wire
+		(pts
+			(xy 73.66 60.96) (xy 90.17 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3ec5014-f599-4047-a5f3-56c3e604b4bc")
+	)
+	(wire
+		(pts
+			(xy 125.73 90.17) (xy 144.78 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0fae40b-5b2e-43b3-89c7-7562c5ef6dbf")
+	)
+	(wire
+		(pts
+			(xy 90.17 97.79) (xy 93.98 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2de00a4-b857-46c9-8fd6-209d5b248f05")
+	)
+	(wire
+		(pts
+			(xy 125.73 53.34) (xy 144.78 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2dfa8c9-1170-4e9f-9ce3-1abadef75e3d")
+	)
+	(wire
+		(pts
+			(xy 137.16 62.23) (xy 137.16 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecd246de-b97e-4ace-bfbe-fd35f2432d5f")
+	)
+	(wire
+		(pts
+			(xy 90.17 77.47) (xy 90.17 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f80435cc-c99e-403e-b41d-87b5ec86bb4d")
+	)
+	(sheet
+		(at 59.055 50.8)
+		(size 14.605 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "157eb108-1b91-4461-99a0-f777f24adadf")
+		(property "Sheetname" "usb-b"
+			(at 59.055 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Molex-105017.kicad_sch"
+			(at 56.388 85.852 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Dm" bidirectional
+			(at 73.66 77.47 0)
+			(uuid "6ef37c32-395c-4fe9-b7bb-3b60b77e5435")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Dp" bidirectional
+			(at 73.66 82.55 0)
+			(uuid "77bbd637-b5b2-408f-9549-0bd13205265e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" bidirectional
+			(at 73.66 60.96 0)
+			(uuid "3efbfaf9-d0e5-4487-a64f-39f6d818d9c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VBUS" bidirectional
+			(at 73.66 53.34 0)
+			(uuid "89296b26-62e3-4eb4-841e-0d15c3ccc829")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "hsch"
+				(path "/5e0eed80-e1d2-4c1e-b02c-dbc9ac5d14c4"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 144.78 87.63)
+		(size 31.75 15.875)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3ce4228f-0195-43d7-a6e9-dc70a06860f2")
+		(property "Sheetname" "2pinConn1"
+			(at 144.78 86.9184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "c-partxyz.kicad_sch"
+			(at 144.526 104.648 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "GND" bidirectional
+			(at 144.78 99.06 180)
+			(uuid "b3f2b82d-946e-4a7d-806a-69845595dbe4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vx" bidirectional
+			(at 144.78 90.17 180)
+			(uuid "516e81fc-9075-4979-9dc3-bd37045b6ebe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "hsch"
+				(path "/5e0eed80-e1d2-4c1e-b02c-dbc9ac5d14c4"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 144.78 50.8)
+		(size 31.75 15.875)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ace2f4a8-a957-41c5-8cdf-7d3bbae29c5a")
+		(property "Sheetname" "2pinConn"
+			(at 144.78 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "c-partxyz.kicad_sch"
+			(at 144.526 67.818 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "GND" bidirectional
+			(at 144.78 62.23 180)
+			(uuid "81223a71-8d68-492a-9f3e-0cefbed9728a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vx" bidirectional
+			(at 144.78 53.34 180)
+			(uuid "7956007e-9a19-4e62-a205-c82583760f1e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "hsch"
+				(path "/5e0eed80-e1d2-4c1e-b02c-dbc9ac5d14c4"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 93.98 87.63)
+		(size 31.75 15.875)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "add875a0-98bb-48f9-8614-ca9f0dd4ea55")
+		(property "Sheetname" "3.3vRegulator1"
+			(at 93.98 86.9184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "TLV75533PDBV.kicad_sch"
+			(at 93.98 104.394 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "3p3V" bidirectional
+			(at 125.73 90.17 0)
+			(uuid "a790388d-bded-446b-bf6f-2d8f2667e887")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V" bidirectional
+			(at 93.98 90.17 180)
+			(uuid "f10d121d-59be-4293-9ef9-571a6a1fd349")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" bidirectional
+			(at 93.98 97.79 180)
+			(uuid "b98e5bd9-af7a-49a2-9b66-2422141259ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "hsch"
+				(path "/5e0eed80-e1d2-4c1e-b02c-dbc9ac5d14c4"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 93.98 50.8)
+		(size 31.75 15.875)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b178d711-3b5e-40f6-b145-2fb45aedfaa2")
+		(property "Sheetname" "3.3vRegulator"
+			(at 93.98 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "TLV75533PDBV.kicad_sch"
+			(at 93.98 67.564 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "3p3V" bidirectional
+			(at 125.73 53.34 0)
+			(uuid "277672d8-6cfe-4498-af88-faf9d22dba00")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V" bidirectional
+			(at 93.98 53.34 180)
+			(uuid "b3e3f468-77cb-4e0a-8fec-22115df101f7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" bidirectional
+			(at 93.98 60.96 180)
+			(uuid "f379b97c-21a5-4236-9b84-6cda3e133a1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "hsch"
+				(path "/5e0eed80-e1d2-4c1e-b02c-dbc9ac5d14c4"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

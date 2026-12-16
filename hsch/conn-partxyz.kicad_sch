@@ -1,0 +1,41 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "1309508f-af62-446a-8c2d-75c546081c61")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "GND"
+		(shape bidirectional)
+		(at 76.2 44.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "55428fcd-c7ba-4153-8887-0bea6a5864ba")
+	)
+	(hierarchical_label "3p3V"
+		(shape bidirectional)
+		(at 99.06 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "844af7b7-a6ca-4c60-8b47-f49052e38409")
+	)
+	(hierarchical_label "5V"
+		(shape bidirectional)
+		(at 76.2 39.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "be142d0d-9f39-4aa4-b63e-89b39af6a273")
+	)
+)
